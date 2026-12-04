@@ -1,0 +1,2 @@
+function o(n){let e=String(n??``);return/^\d{8,}$/.test(e)||/^0\d+$/.test(e)?`"=""${e}"""`:`"${e.replace(/"/g,`""`)}"`}function i(n,e,c){let s=`﻿`+[e.map(r=>o(r.label)).join(`;`),...c.map(r=>e.map(a=>o(r[a.key])).join(`;`))].join(`
+`),t=document.createElement(`a`);t.href=URL.createObjectURL(new Blob([s],{type:`text/csv;charset=utf-8`})),t.download=n,t.click(),URL.revokeObjectURL(t.href)}export{o as n,i as t};
