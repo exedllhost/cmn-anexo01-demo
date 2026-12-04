@@ -1,0 +1,1 @@
+function e(t){return`S/ ${t.toLocaleString(`en-US`,{minimumFractionDigits:2,maximumFractionDigits:2})}`}function a(t){let[r,i,n]=t.split(`-`);return r&&i&&n?`${n}/${i}/${r}`:t}export{e as n,a as t};

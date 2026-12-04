@@ -1,0 +1,1 @@
+function e(n){return JSON.stringify(n??null)}function u(n,r){return n==null?!0:n!==r}export{u as n,e as t};
