@@ -1,1 +1,0 @@
-import{Nn as o,jn as o$1}from"./main-ANOH3IB7.js";var m=[{path:o.slice(1),loadComponent:()=>import(`./chunk-CR4A-FQG.js`).then(o=>o.SeguimientoDplaipComponent)},{path:o$1.slice(1),loadComponent:()=>import(`./chunk-BEAYcQPw.js`).then(o=>o.ConsultaEntidadComponent)}];export{m as CONSULTAS_ROUTES};

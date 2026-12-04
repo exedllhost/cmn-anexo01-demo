@@ -1,1 +1,0 @@
-import{t as r}from"./chunk-Csfhn5mf.js";import"./main-ANOH3IB7.js";export{r as MessageBoxComponent};
