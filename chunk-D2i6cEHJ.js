@@ -1,0 +1,1 @@
+import{Gt as t,It as Gi,Pr as T,ai as ie}from"./main-EM6SL2DM.js";var m=class r{http=T(Gi);url=`${t.api.baseUrl}/configuracion/parametros-cmn`;obtener(){return this.http.get(this.url)}guardar(t){return this.http.put(this.url,t)}static ɵfac=function(i){return new(i||r)};static ɵprov=ie({token:r,factory:r.ɵfac,providedIn:`root`})};export{m as t};
