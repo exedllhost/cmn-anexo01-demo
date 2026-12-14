@@ -1,0 +1,1 @@
+function g(n){if(!n)return``;let t=new Date(n),e=r=>String(r).padStart(2,`0`);return`${e(t.getDate())}/${e(t.getMonth()+1)}/${t.getFullYear()}    ${e(t.getHours())}:${e(t.getMinutes())}:${e(t.getSeconds())}`}export{g as t};

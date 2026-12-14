@@ -1,0 +1,1 @@
+import{t as y}from"./chunk-BOYHbRsx.js";import"./main-GHC2U44G.js";export{y as ChartSectionComponent};
