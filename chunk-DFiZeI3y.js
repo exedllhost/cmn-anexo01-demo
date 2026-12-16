@@ -1,1 +1,0 @@
-var o={ELABORADO:`Elaborado`,VERIFICADO:`Verificado`,VALIDADO:`Validado`,APROBADO:`Aprobado`,RECHAZADO:`Rechazado`,OBSERVADO:`Observado`,ELIMINADO:`Eliminado`};var O=[o.APROBADO,o.OBSERVADO,o.RECHAZADO];var A=[`Información incompleta`,`Datos incorrectos`,`No procede`,`Otros`];export{O as n,o as r,A as t};
