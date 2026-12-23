@@ -1,1 +1,0 @@
-import{Tt as t,pt as Gi,ui as ie,zr as T}from"./main-PQX2UB4L.js";var m=class r{http=T(Gi);url=`${t.api.baseUrl}/configuracion/parametros-cmn`;obtener(){return this.http.get(this.url)}guardar(t){return this.http.put(this.url,t)}static ɵfac=function(i){return new(i||r)};static ɵprov=ie({token:r,factory:r.ɵfac,providedIn:`root`})};export{m as t};

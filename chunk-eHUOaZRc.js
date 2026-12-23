@@ -1,0 +1,1 @@
+import{Ci as ie,Nt as t,Qr as T,xt as Gi}from"./main-3MMVK5C2.js";var m=class r{http=T(Gi);url=`${t.api.baseUrl}/configuracion/parametros-cmn`;obtener(){return this.http.get(this.url)}guardar(t){return this.http.put(this.url,t)}static ɵfac=function(i){return new(i||r)};static ɵprov=ie({token:r,factory:r.ɵfac,providedIn:`root`})};export{m as t};
