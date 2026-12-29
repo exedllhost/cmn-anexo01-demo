@@ -1,1 +1,0 @@
-import{Ai as ie,Jt as t,xi as b,zt as Wi}from"./main-M5FEKSHD.js";var m=class r{http=b(Wi);url=`${t.api.baseUrl}/configuracion/parametros-cmn`;obtener(){return this.http.get(this.url)}guardar(t){return this.http.put(this.url,t)}static ɵfac=function(i){return new(i||r)};static ɵprov=ie({token:r,factory:r.ɵfac,providedIn:`root`})};export{m as t};
