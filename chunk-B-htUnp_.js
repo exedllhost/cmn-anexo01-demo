@@ -1,0 +1,1 @@
+var e=i=>i.replace(/^Anexo (0[12])/,`Anexo N° $1`);export{e as t};
