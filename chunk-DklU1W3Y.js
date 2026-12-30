@@ -1,0 +1,1 @@
+import{Ci as b,Jt as t,Mi as ie,zt as Wi}from"./main-W2LILB3S.js";var m=class r{http=b(Wi);url=`${t.api.baseUrl}/configuracion/parametros-cmn`;obtener(){return this.http.get(this.url)}guardar(t){return this.http.put(this.url,t)}static ɵfac=function(i){return new(i||r)};static ɵprov=ie({token:r,factory:r.ɵfac,providedIn:`root`})};export{m as t};

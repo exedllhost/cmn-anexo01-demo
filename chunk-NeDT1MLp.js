@@ -1,0 +1,1 @@
+import{Mi as ie,kr as Ho}from"./main-W2LILB3S.js";var n=class a{modo=Ho(null);abrir(o){this.modo.set(o)}alternar(o){this.modo.update(e=>e===o?null:o)}cerrar(){this.modo.set(null)}static ɵfac=function(e){return new(e||a)};static ɵprov=ie({token:a,factory:a.ɵfac,providedIn:`root`})};export{n as t};
