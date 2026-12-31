@@ -1,0 +1,1 @@
+import{ar as o,rr as o$1}from"./main-L2N76HK6.js";var m=[{path:o.slice(1),loadComponent:()=>import(`./chunk-CdpoY5bG.js`).then(o=>o.SeguimientoDplaipComponent)},{path:o$1.slice(1),loadComponent:()=>import(`./chunk-BzLAlr5d.js`).then(o=>o.ConsultaEntidadComponent)}];export{m as CONSULTAS_ROUTES};
